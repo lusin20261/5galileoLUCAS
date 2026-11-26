@@ -1,0 +1,17 @@
+print("==========")
+print ("MI CALCULADORA")
+print("==========")
+while True:
+print("")
+print("¿QUE OPERACION DESEAS REALIZAR?")
+print("1.sumar")
+print ("2.resta")
+print ("3.division")
+print ("4.salir")
+opcion=input("ELIGE UNA OPCION:")
+if opcion == "1":
+ num1 = input ("Ingresa el primer numero")
+ num1 = int(num1)
+ num2 = input ("Ingresa el segundo numero")
+ num2 = int (num2)
+print("El resultado de la resta es:", num1-num2)
